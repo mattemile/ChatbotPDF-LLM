@@ -1,0 +1,170 @@
+.message-bubble {
+  margin-bottom: 1rem;
+  max-width: 80%;
+}
+
+.message-bubble.user {
+  margin-left: auto;
+}
+
+.message-bubble.bot {
+  margin-right: auto;
+}
+
+.message-content {
+  padding: 0.75rem 1rem;
+  border-radius: 16px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.message-bubble.user .message-content {
+  background: #1976d2;
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.message-bubble.bot .message-content {
+  background: #f5f5f5;
+  color: #333;
+  border-bottom-left-radius: 4px;
+}
+
+.message-bubble.error .message-content {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.message-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.sources-button {
+  background: none;
+  border: 1px solid #1976d2;
+  color: #1976d2;
+  padding: 0.25rem 0.75rem;
+  border-radius: 16px;
+  font-size: 0.8rem;
+  transition: all 0.2s;
+}
+
+.sources-button:hover {
+  background: #e3f2fd;
+}
+
+.no-sources-hint {
+  font-size: 0.75rem;
+  color: #9e9e9e;
+  font-style: italic;
+}
+
+.cache-badge {
+  font-size: 0.7rem;
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.time-badge {
+  font-size: 0.7rem;
+  background: #f3e5f5;
+  color: #7b1fa2;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+.sources-panel {
+  margin-top: 0.75rem;
+  padding: 1rem;
+  background: #fafafa;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.sources-panel h4 {
+  font-size: 0.85rem;
+  color: #616161;
+  margin-bottom: 0.75rem;
+}
+
+.source-item {
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.source-item:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.source-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.source-icon {
+  background: #d32f2f;
+  color: white;
+  padding: 0.15rem 0.4rem;
+  border-radius: 2px;
+  font-size: 0.65rem;
+  font-weight: bold;
+}
+
+.source-filename {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.source-page {
+  font-size: 0.75rem;
+  color: #757575;
+}
+
+.similarity-bar-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+  min-width: 80px;
+}
+
+.similarity-bar {
+  height: 6px;
+  background: #4caf50;
+  border-radius: 3px;
+  min-width: 4px;
+  transition: width 0.3s;
+}
+
+.similarity-score {
+  font-size: 0.7rem;
+  color: #616161;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.source-excerpt {
+  font-size: 0.85rem;
+  color: #616161;
+  background: white;
+  padding: 0.5rem 0.75rem;
+  border-left: 3px solid #1976d2;
+  margin: 0;
+  border-radius: 0 4px 4px 0;
+  max-height: 150px;
+  overflow-y: auto;
+}

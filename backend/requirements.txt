@@ -1,0 +1,9 @@
+fastapi==0.115.6 #api rest
+uvicorn[standard]==0.34.0 # per FastAPI asynch
+chromadb==0.6.3 #database vettoriale per memorizzare, indicizzare e ricercare embeddings
+redis==5.2.1 # per cache sql
+pdfplumber==0.11.4 #lib estrarre info da pdf
+python-multipart==0.0.20 # più efficenza di calcoli cpu
+pydantic==2.10.4 #lib python per gestione classi etc
+pydantic-settings==2.7.1 #gestire le configurazioni e settaggi di python
+sqlalchemy==2.0.36  #sql tools
